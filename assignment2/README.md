@@ -5,7 +5,7 @@
 ## Estructura
 - `data/`: imágenes del enunciado (no se modifican)
 - `examples/`: notebooks de ejemplo del profe
-- `notebooks/`: `partA_segmentation.ipynb` (ejercicios 1–3) y `partB_features.ipynb` (ejercicios 4–5). Las dos partes son independientes: cada uno puede trabajar en la suya sin conflictos.
+- `notebooks/`: `assignment2.ipynb`, un único notebook con la Part A (ejercicios 1–3) y la Part B (ejercicios 4–5). Lo edita una sola persona a la vez: hacer `git pull` antes de tocarlo y push al terminar. (`partA_segmentation.ipynb` y `partB_features.ipynb` quedan obsoletos.)
 - `figures/`: figuras exportadas para la presentación
 - `submission/`: notebook final unificado, el HTML y el PDF
 
